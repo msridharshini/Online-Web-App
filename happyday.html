@@ -91,17 +91,32 @@
         const isClickOnButton = profileBtn.contains(e.target);
 
         if (isClickOnButton) {
-          // Toggle visibility on button click
+          // Toggle popup visibility when clicking the profile button
           if (profilePopup.style.display === "block") {
             profilePopup.style.display = "none";
           } else {
             profilePopup.style.display = "block";
           }
         } else if (!isClickInsidePopup) {
-          // Click outside the popup
+          // Clicked outside both popup and button
           profilePopup.style.display = "none";
         }
       });
+
+      // Search functionality
+      function searchFunction() {
+        const query = document.getElementById("searchInput").value;
+        if (query.trim() === "") {
+          alert("Please enter something to search.");
+        } else {
+          alert("You searched for: " + query);
+        }
+      }
+
+      // Toggle hamburger menu (for mobile)
+      function toggleMenu() {
+        document.getElementById("navMenu").classList.toggle("active");
+      }
     </script>
   </body>
 </html>
