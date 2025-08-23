@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edit Entry - Online Diary</title>
+    <link rel="stylesheet" href="happy.css" />
+  </head>
+  <body>
+    <!-- Top Navbar -->
+    <nav class="navbar">
+      <!-- Left: Logo -->
+      <div class="nav-left">
+        <img src="image/Vector.png" alt="Logo" class="logo-img" />
+        <div class="logo">
+          <a href="#">MyDiary <span>Notes</span></a>
+        </div>
+      </div>
+
+      <!-- Hamburger (mobile) -->
+      <div class="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+
+      <!-- Right: Menu -->
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="letter.html">Diary</a></li>
+        <li><a href="index.html">Log out</a></li>
+        <li><button id="profileBtn" class="bt-profile">Profile</button></li>
+      </ul>
+    </nav>
+
+    <!-- Second Navbar -->
+    <nav class="twoonav">
+      <ul class="nav-buttons">
+        <li>
+          <button class="navlog2"><a href="#">ADD</a></button>
+        </li>
+        <li>
+          <button class="navlog2"><a href="#">DELETE</a></button>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+      <!-- Right: Pencil + Form -->
+      <div class="right">
+        <div class="pencil"></div>
+        <div class="form-card">
+          <label>
+            <span>Name</span>
+            <input type="text" placeholder="Enter name" />
+          </label>
+          <label>
+            <span>Birthday</span>
+            <input type="text" placeholder="Enter day" />
+          </label>
+          <label>
+            <span>Memory</span>
+            <textarea placeholder="Write your story..."></textarea>
+          </label>
+        </div>
+      </div>
+
+      <!-- Left: Search -->
+      <div class="search-section">
+        <input type="text" id="searchInput" placeholder="Type to search" />
+        <button onclick="searchFunction()">Search</button>
+      </div>
+    </div>
+
+    <!-- Profile Popup -->
+    <div class="profile-popup" id="profilePopup">
+      <div class="profile-card">
+        <img src="imgsrc/i.png" alt="Profile" class="profile-pic" />
+        <h2 class="username">Kalai Iyappan</h2>
+        <p class="email">kalai.iyappan@gmail.com</p>
+        <button class="logout-btn">SETTING</button>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+      const profileBtn = document.getElementById("profileBtn");
+      const profilePopup = document.getElementById("profilePopup");
+
+      window.addEventListener("click", (e) => {
+        const isClickInsidePopup = profilePopup.contains(e.target);
+        const isClickOnButton = profileBtn.contains(e.target);
+
+        if (isClickOnButton) {
+          // Toggle visibility on button click
+          if (profilePopup.style.display === "block") {
+            profilePopup.style.display = "none";
+          } else {
+            profilePopup.style.display = "block";
+          }
+        } else if (!isClickInsidePopup) {
+          // Click outside the popup
+          profilePopup.style.display = "none";
+        }
+      });
+    </script>
+  </body>
+</html>

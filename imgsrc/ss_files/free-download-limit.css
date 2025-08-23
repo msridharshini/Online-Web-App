@@ -1,0 +1,185 @@
+.free-download-limit {
+    width: 600px;
+    max-width: 100%;
+    padding: 0 16px;
+    background-color: transparent;
+}
+
+.free-download-limit .complex-box {
+    min-height: unset;
+}
+
+.free-download-limit .complex-box-close {
+    top: 10px;
+    right: 24px;
+}
+
+.free-download-limit .popup_inner {
+    padding: 0 16px 20px;
+    background-color: #fff;
+    border-radius: 8px;
+}
+
+.free-download-limit .title {
+    font-weight: 700;
+    font-size: 24px;
+    color: black;
+    margin-bottom: 20px;
+    height: unset;
+}
+
+.free-download-limit .countdown {
+
+    width: fit-content;
+    margin: 0 auto;
+    background-color: #FFFBF4;
+    font-size: 12px;
+    font-weight: bold;
+
+    padding: 8px 18px;
+    margin-bottom: 40px;
+}
+
+.free-download-limit .countdown span {
+    display: inline-block;
+    width: 22px;
+    height: 22px;
+    text-align: center;
+    line-height: 22px;
+    background-color: #E44739;
+    color: #fff;
+    border-radius: 2px;
+}
+
+
+.free-download-limit .detail {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.free-download-limit .rights {
+    font-size: 14px;
+    color: #333;
+    font-weight: 500;
+    margin-right: 70px;
+}
+
+[dir=rtl] .free-download-limit .rights {
+    margin-right: unset;
+    margin-left: 70px;
+}
+
+.free-download-limit .rights li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.free-download-limit .rights span {
+    margin: 0 6px;
+}
+
+.free-download-limit .rights span svg {
+    width: 20px;
+    height: 20px;
+}
+
+
+.free-download-limit .txt {
+    color: #E44739;
+    font-size: 14px;
+    font-weight: 500;
+    background-color: #FFF3F2;
+    padding: 4px 8px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+}
+
+.free-download-limit .premium-btn {
+    display: block;
+    background-color: #FF9000;
+    color: #fff;
+    padding: 12px 16px;
+
+    width: 40%;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 6px;
+    margin-bottom: 16px;
+}
+
+.free-download-limit .txt2 {
+    text-align: center;
+    font-size: 12px;
+    color: #0C0C0C;
+    margin-bottom: 16px;
+}
+
+.free-download-limit .plan-switch {
+    color: #000;
+    font-weight: 600;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.free-download-limit .switch {
+    display: inline-block;
+    width: 50px;
+    height: 26px;
+    border-radius: 999px;
+    background-color: #000;
+    padding: 2px;
+    margin-right: 4px;
+    cursor: pointer;
+}
+
+.free-download-limit .switch[data-on="10"] .switch-value {
+    transform: translate(100%);
+}
+
+.free-download-limit .switch-value {
+    background-color: #fff;
+    border-radius: 50%;
+    height: 22px;
+    width: 22px;
+    transition: .3s transform cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.free-download-limit .price-wrap {
+    font-size: 18px;
+    color: #666666;
+}
+
+.free-download-limit .price-wrap .price {
+    color: #000;
+    font-size: 48px;
+    font-weight: 700;
+}
+
+
+@media (max-width: 768px) {
+
+    .free-download-limit .rights {
+        margin-right: 16px;
+    }
+
+    [dir="rtl"] .free-download-limit .rights {
+        margin-right: unset;
+        margin-left: 16px;
+    }
+
+    .price-wrap .price {
+        font-size: 32px;
+    }
+
+    .free-download-limit .premium-btn {
+        width: 90%;
+    }
+
+}

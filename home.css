@@ -1,0 +1,342 @@
+/* ---------- Reset & variables ---------- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+:root {
+  --primary: #5c3c63;
+  --muted: #baadbd;
+  --card-bg: #fff0f5;
+  --card-shadow: rgba(92, 60, 99, 0.12);
+  --page-bg: #fbfbfb;
+  --max-width: 1200px;
+  --gap: 20px;
+}
+
+/* ---------- Page & background ---------- */
+body {
+  background-color: var(--page-bg);
+  font-family: "Poppins", sans-serif;
+  /* fix the path to your image file name */
+  background-image: url("Vector Diary2.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  color: var(--primary);
+  line-height: 1.4;
+}
+
+/* Navbar links */
+
+/* Navbar container */
+.navbar {
+  display: flex;
+
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fff;
+  padding: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  flex-wrap: wrap;
+}
+
+/* Left logo section */
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-img {
+  height: 30px;
+  width: 30px;
+}
+
+.logo a {
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  color: #000;
+  line-height: 1.2;
+}
+
+.logo span {
+  font-size: 12px;
+  color: #baadbd;
+  font-weight: normal;
+}
+
+/* Menu styles */
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 90px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu li {
+  display: flex;
+  align-items: center;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #baadbd;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+.nav-menu a:hover {
+  color: #5c3c63;
+}
+
+/* Buttons - same style for both a and button */
+.btn {
+  display: inline-block; /* makes both behave the same */
+  border: none;
+  padding: 8px 16px; /* same padding for both */
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: none;
+  text-align: center;
+  line-height: normal; /* consistent text height */
+}
+
+.bt {
+  display: inline-block; /* makes both behave the same */
+  border: none;
+  padding: 8px 18px; /* same padding for both */
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 17px;
+  text-decoration: none;
+  text-align: center;
+  line-height: normal; /* consistent text height */
+}
+
+.bt-profile {
+  background-color: #5c3c63;
+  color: #baadbd;
+}
+
+.nav-menu .bt-profile:hover {
+  color: #5c3c63;
+}
+
+.btn-birthday {
+  background-color: #5c3c63;
+  color: white;
+}
+
+/* Responsive navbar for mobile */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .nav-menu li {
+    width: 100%;
+  }
+
+  .nav-menu a,
+  .btn {
+    display: block;
+    width: 100%;
+    text-align: center;
+  }
+}
+
+ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: 10px;
+}
+
+li {
+  margin: 0;
+}
+li a {
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
+  padding: 6px 8px;
+  display: inline-block;
+}
+
+/* make space for fixed navbar */
+.main-content {
+  padding-top: 92px; /* adjust if navbar height changes */
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+/* ---------- Users grid (responsive) ---------- */
+/* Recommended: wrap all .otheruser* divs in a .users-container */
+.users-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--gap);
+  align-items: start;
+  width: 100%;
+  margin-bottom: 40px;
+}
+
+/* Generic user-card used by new HTML structure */
+.user-card,
+[class^="otheruser"] {
+  /* supports .otheruser, .otheruser1, ... */
+  background: var(--card-bg);
+  border-radius: 16px;
+  box-shadow: 0 6px 18px var(--card-shadow);
+  padding: 20px;
+  text-align: center;
+  width: 100%;
+  height: auto;
+}
+
+/* Profile image inside card */
+.user-card .profile-pic,
+.otheruser .profile-picc,
+[class*="profile-picc"] {
+  display: block;
+  margin: 0 auto 12px;
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid var(--primary);
+  background: #fff;
+}
+
+/* Name / email / time */
+.user-card .username,
+[class*="namee"] {
+  font-size: 1.1rem;
+  color: var(--primary);
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.user-card .email,
+[class*="Email"],
+[class*="email"] {
+  color: #6c757d;
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+}
+
+.user-card .time,
+[class*="time"] {
+  color: #8a7a8b;
+  font-size: 0.85rem;
+}
+
+/* ---------- Profile popup ---------- */
+.profile-popup {
+  display: none; /* toggled by JS */
+  position: fixed;
+  inset: 0; /* full screen container to center easily */
+  z-index: 300;
+  pointer-events: none; /* let inner card handle clicks */
+}
+.profile-popup .profile-card {
+  pointer-events: auto;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: min(340px, 90%);
+  background: var(--card-bg);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px var(--card-shadow);
+  padding: 22px;
+  text-align: center;
+}
+.profile-popup .profile-card .profile-pic {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 12px;
+}
+.profile-popup .logout-btn {
+  background: var(--primary);
+  color: white;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 700;
+  margin-top: 12px;
+}
+
+/* ---------- Other misc (your .one) ---------- */
+.one {
+  background: #eae0e8;
+  border-radius: 20px;
+  color: var(--primary);
+  padding: 12px;
+  width: 100%;
+  max-width: 300px;
+}
+
+/* ---------- Responsive tweaks ---------- */
+@media (max-width: 1024px) {
+  .navdiv {
+    padding: 0 8px;
+  }
+  .logo a {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  ul {
+    display: none;
+  } /* hide full nav on small screens (you can add a hamburger later) */
+  .navbar {
+    padding: 8px 12px;
+  }
+  .main-content {
+    padding-top: 88px;
+  }
+  .user-card,
+  [class^="otheruser"] {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 420px) {
+  .logo a {
+    font-size: 14px;
+  }
+  .user-card .username,
+  [class*="namee"] {
+    font-size: 1rem;
+  }
+  .user-card .email,
+  [class*="Email"] {
+    font-size: 0.9rem;
+  }
+  .user-card .time,
+  [class*="time"] {
+    font-size: 0.8rem;
+  }
+  .profile-popup .profile-card {
+    padding: 18px;
+  }
+}

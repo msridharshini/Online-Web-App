@@ -1,0 +1,262 @@
+#FlashPresentation embed {
+    width: 100%;
+    height: 100%;
+}
+
+.free-download-attribute .attr-content>p.show {
+    display: flex !important;
+    justify-content: center;
+}
+
+.free-download-attribute::after {
+    content: '';
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    transform: translateX(-50%) translateY(-50%);
+    top: 50%;
+    left: 50%;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: -1;
+}
+
+.free-download-attribute {
+    background: none;
+}
+
+.free-download-attribute .inner {
+    background-color: #fff;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+ 
+
+.detail_fu .content_list .lists .img_size {
+    height: 30px;
+    line-height: 20px;
+}
+
+.detail_main .main_box .box_r .r_moreimg .more_top>span>i {
+    font-size: 14px;
+    color: #40a0f4;
+    cursor: pointer;
+}
+
+.detail_main .main_box .box_r .r_moreimg .more_top .see-m {
+    float: right;
+    color: #40a0f4;
+    line-height: 30px;
+    cursor: pointer;
+}
+
+.detail_fu .fu_box .more-pic {
+    overflow: hidden;
+    padding-top: 12px;
+}
+
+.detail_fu .fu_box h2 {
+    float: left;
+    font-size: 24px;
+    font-weight: 700;
+    color: #333;
+    line-height: 58px;
+}
+
+.detail_fu .fu_box .see-m {
+    float: right;
+    color: #40a0f4;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 58px;
+    cursor: pointer;
+}
+
+.detail_title_h1 {
+    font-size: 18px;
+    color: #333;
+    line-height: 26px;
+    padding: 7px 0;
+    width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-weight: 700;
+}
+
+.Bigimg-box .down-view .viewload,
+.Bigimg-box .down-view .download {
+    cursor: pointer;
+}
+
+.copyDown {
+    height: 60px;
+    background: #e3f1fe;
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: center;
+    line-height: 60px;
+    color: #40a0f4;
+    transition: all 0.3s;
+}
+
+.copyDown:hover {
+    background: #40a0f4;
+    color: #fff;
+}
+
+.copyDown i {
+    font-size: 20px;
+}
+
+.copyDown_tips {
+    display: none;
+    position: absolute;
+    top: -50px;
+    right: 10px;
+    background-color: rgb(0 0 0 / 60%);
+    border-radius: 4px;
+    text-align: center;
+    height: 40px;
+    line-height: 40px;
+    box-shadow: 0px 0px 4px rgb(33 150 243 / 30%);
+    color: #fff;
+    white-space: nowrap;
+    padding: 0 8px
+}
+
+.copyDownMain::before {
+    display: none;
+    width: 0;
+    height: 0;
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    content: '';
+    border-top: 4px solid rgb(0 0 0 / 60%);
+    border-left: 4px solid rgba(0, 0, 0, 0);
+    border-right: 4px solid rgba(0, 0, 0, 0);
+    z-index: 1;
+}
+
+.copyDown_tips_edge {
+    opacity: 0.6;
+    background-color: #000;
+}
+
+.copyDown_tips_Main_edge::before {
+    border-top: 4px solid #000;
+    display: none;
+    width: 0;
+    height: 0;
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    content: '';
+    border-left: 4px solid rgba(0, 0, 0, 0);
+    border-right: 4px solid rgba(0, 0, 0, 0);
+    z-index: 1;
+    opacity: 0.6;
+}
+
+.copyDownMain.show::before {
+    display: block;
+}
+
+.copyDownMain {
+    position: relative;
+    width: 80px;
+    margin: 0 15px;
+}
+
+.detail_main .main_box_img .box_r .r_top .down_box .pub .addCopy {
+    width: 140px;
+}
+
+.banquan {
+    cursor: pointer;
+}
+
+.l_prf .toVipBtn {
+    display: inline-block;
+    height: 24px;
+    background: #faad14;
+    border-radius: 4px;
+    line-height: 24px;
+    color: #fff;
+    padding: 0 10px;
+    cursor: pointer;
+}
+
+.detail_main .main_box .box_r .r_top .vip_sele .personal,
+.enterprise {
+    cursor: pointer;
+    flex: 1;
+}
+
+.l_img .img_center {
+    position: absolute;
+    top: 0;
+}
+
+.detail-img a {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.detail-img a img {
+    width: 100%;
+    height: 100%;
+}
+
+.detail-img figcaption {
+    text-align: center;
+    color: #999;
+    margin-top: 15px;
+    font-size: 12px;
+}
+
+
+.img-size {
+    height: 272px;
+    width: 203px;
+}
+
+.slider-imgbox {
+    display: flex !important;
+    flex-wrap: wrap;
+    gap: 10px;
+    position: absolute;
+}
+
+.slider-imgbox-hb>figure {
+    float: left;
+    box-sizing: border-box;
+}
+
+.slider-imgbox-hb>figure>a img {
+    width: 100%;
+    height: 100%;
+}
+
+.banner_slider {
+    height: 210px;
+}
+
+.banner_slider-hb {
+    height: 554px;
+}
+
+.slider-imgbox.slider-imgbox-hb>a {
+    margin: 0 !important;
+}
+
+ 
+
+ 

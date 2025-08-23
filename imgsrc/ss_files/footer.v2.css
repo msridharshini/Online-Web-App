@@ -1,0 +1,483 @@
+#footer_new {
+    background: #000;
+}
+
+.footer_new {
+    width: 1430px;
+    margin: 0 auto;
+    max-width: 100%;
+}
+
+.footer-lovedeals {
+    display: flex;
+    align-items: center;
+    color: #fff;
+    margin-right: 64px;
+    flex: 1;
+}
+
+.footer-lovedeals img {
+    margin-right: 16px;
+}
+
+[dir='rtl'] .footer-lovedeals img {
+    margin-left: 16px;
+    margin-right: 0px;
+}
+
+[dir="rtl"] .footer-lovedeals {
+    margin-left: 64px;
+    margin-right: 0;
+}
+
+.footer-lovedeals .name {
+    font-size: 24px;
+}
+
+.footer-lovedeals .desc {
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.footer-logo-box {
+    padding: 16px;
+}
+
+.footer-logo {
+    height: 64px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.footer-logo a i {
+    font-size: 200px;
+    color: #fff;
+}
+
+.footer_new .footer_title {
+    padding-top: 8px;
+    line-height: 100px;
+    text-align: center;
+    color: #fff;
+    font-size: 36px;
+    border-bottom: 1px solid #444;
+}
+
+.footer_new .footer_title>span {
+    color: #40a0f4;
+}
+
+.footer_new .footer_title i {
+    font-size: 36px;
+}
+
+.footer_new .footer_title>i {
+    color: #f12b2c;
+}
+
+.footer_new .footer_content {
+    padding-top: 28px;
+    padding-bottom: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.footer-coupon {
+    font-size: 14px;
+    text-align: center;
+    color: rgb(212, 212, 212);
+    line-height: 1.5;
+}
+
+.footer_new .footer-links {
+    padding: 0 16px;
+}
+
+.footer_new .footer-links div {
+    line-height: 30px;
+    color: #fff;
+    font-weight: bold;
+}
+
+.footer_new .footer-links div .iconfont{
+    display: none;
+}
+
+.footer_new .footer-links ul>li {
+    line-height: 30px;
+    color: #999;
+    font-size: 14px;
+}
+
+.footer_new .footer_content .follow_us .us_ipt .us_ipt_pop>p:hover>span,
+.footer_new .footer-links ul>li>a {
+    color: #c0c0c0;
+}
+
+.footer_new .footer-links ul>li>a:hover {
+    text-decoration: underline;
+}
+
+.footer_new .footer_content .follow_us .tit {
+    font-size: 14px;
+    color: #999;
+    line-height: 34px;
+    padding-left: 6px;
+}
+
+.footer_new .footer_content .follow_us .us_box {
+    display: flex;
+    margin-top: 10px;
+}
+
+.footer_new .footer_content .follow_us .us_box>a {
+    width: 42px;
+    height: 42px;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    text-align: center;
+    margin-right: 20px;
+    display: inline-block;
+}
+
+[dir="rtl"] .footer_new .footer_content .follow_us .us_box>a {
+    margin-right: 0px;
+    margin-left: 20px;
+}
+
+.footer_new .footer_content .follow_us .us_box>a>i {
+    color: #fff;
+    font-size: 16px;
+    line-height: 38px;
+}
+
+.footer_new .footer_content .follow_us .us_box>a:hover {
+    border: 2px solid #fff;
+}
+
+.footer_new .footer_content .follow_us .us_ipt {
+    width: 100%;
+    height: 40px;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 4px;
+    padding: 0 12px;
+    cursor: pointer;
+    margin-top: 50px;
+    position: relative;
+}
+
+.footer_new .footer_content .follow_us .us_ipt:hover .us_ipt_pop {
+    display: block !important;
+}
+
+.footer_new .footer_content .follow_us .us_ipt .icon-languagetubiao {
+    float: left;
+    font-size: 16px;
+    color: #fff;
+    line-height: 36px;
+}
+
+.footer_new .footer_content .follow_us .us_ipt>span {
+    font-size: 14px;
+    color: #fff;
+    line-height: 36px;
+    margin-left: 10px;
+    float: left;
+}
+
+.footer_new .footer_content .follow_us .us_ipt .icon-xiajiantou {
+    float: right;
+    line-height: 36px;
+    color: #fff;
+    font-size: 16px;
+}
+
+.footer_new .footer_content .follow_us .us_ipt .us_ipt_pop {
+    position: absolute;
+    width: 235px;
+    background: #f5f5f5;
+    box-shadow: 0 0 6px 0 rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+    height: 172px;
+    top: 100%;
+    left: -2px;
+    overflow-y: scroll;
+    display: none;
+}
+
+.footer_new .footer_content .follow_us .us_ipt .us_ipt_pop::-webkit-scrollbar {
+    border-radius: 4px;
+    background: #f0f0f0;
+    width: 8px;
+}
+
+.footer_new .footer_content .follow_us .us_ipt .us_ipt_pop::-webkit-scrollbar-thumb {
+    background: #cdcdcd;
+    width: 8px;
+    border-radius: 4px;
+}
+
+.footer_new .footer_content .follow_us .us_ipt .us_ipt_pop>p {
+    overflow: hidden;
+    padding-left: 20px;
+    padding-right: 8px;
+}
+
+.footer_new .footer_content .follow_us .us_ipt .us_ipt_pop>p>span {
+    font-size: 14px;
+    color: #666;
+    line-height: 28px;
+    float: left;
+}
+
+.footer_new .footer_content .follow_us .us_ipt .us_ipt_pop>p>i {
+    float: right;
+    line-height: 28px;
+    font-size: 14px;
+    color: #40a0f4;
+    display: none;
+}
+
+.footer_new .footer_content .follow_us .us_ipt .us_ipt_pop>p.on>i {
+    display: block;
+}
+
+.footer_new .footer_content .follow_us .us_ipt .us_ipt_pop>p:hover {
+    background: #40a0f4;
+}
+
+div.mediaHead .footer_new .footer_content .follow_us .us_ipt .icon-languagetubiao {
+    color: #999;
+}
+
+.footer_new .footer_infor {
+    height: 72px;
+}
+
+.footer_new .footer_infor .infor_left {
+    overflow: hidden;
+    text-align: center;
+}
+
+.footer_new .footer_infor .infor_left>span {
+    font-size: 14px;
+    line-height: 72px;
+    color: #888;
+}
+
+body div.mediaHead {
+    background: #fff !important;
+}
+
+div.mediaHead .footer_new .footer_title {
+    border-bottom: 1px solid #e5e5e5;
+    color: #666;
+}
+
+div.mediaHead .footer_new .footer_content {
+    border-bottom: 1px solid #e5e5e5;
+}
+
+div.mediaHead .footer_new .footer_content .follow_us .us_ipt .icon-xiajiantou,
+div.mediaHead .footer_new .footer_content .follow_us .us_ipt>span,
+div.mediaHead .footer_new .footer-links>ul>li>a,
+div.mediaHead .footer_new .footer_infor .infor_left>span {
+    color: #666;
+}
+
+div.mediaHead .footer_new .footer_content .follow_us .us_box>a {
+    box-shadow: 0 0 6px 0 rgba(0, 0, 0, 0.1);
+}
+
+div.mediaHead .footer_new .footer_content .follow_us .us_box>a>i.icon-Facebook {
+    color: #3b5998;
+}
+
+div.mediaHead .footer_new .footer_content .follow_us .us_box>a>i.icon-Twitter {
+    color: #1ab2e8;
+}
+
+div.mediaHead .footer_new .footer_content .follow_us .us_box>a>i.icon-Pinterest {
+    color: #bd081c;
+}
+
+div.mediaHead .footer_new .footer_content .follow_us .us_ipt {
+    border: 2px solid #e5e5e5;
+}
+
+@media screen and (max-width:1680px) {
+    .footer_new {
+        width: 1200px;
+    }
+}
+
+@media screen and (max-width:1460px) {
+    .footer_new {
+        width: 1100px;
+    }
+
+    .footer_new .footer_title,
+    .footer_new .footer_title i {
+        font-size: 32px;
+    }
+}
+
+@media screen and (max-width:1100px) {
+    html {
+        font-size: 13.3333vw !important;
+    }
+
+    body {
+        font-size: initial;
+    }
+
+    .footer-logo-box {
+        flex-basis: 100%;
+    }
+
+    .footer_new .footer_title {
+        display: none;
+    }
+
+    .footer_new {
+        width: 100%;
+        padding: 0 0.3rem;
+    }
+
+    .footer_new .footer_content {
+        padding: 0.2rem 0;
+    }
+
+    .footer_new .footer-links {
+        width:100%;
+        padding: 0;
+    }
+
+    .footer_new .footer-links div{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .footer_new .footer-links div .iconfont{
+        display: inline-block;
+    }
+
+    .footer_new .footer-links ul {
+        display: none;
+    }
+
+    .footer_new .footer-links.on ul {
+        display: block;
+    }
+
+    .footer_new .footer-links>ul>li {
+        font-size: 0.3rem;
+        line-height: 0.7rem;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .footer_new .footer_content .follow_us .tit {
+        font-size: 0.2rem;
+        line-height: 0.4rem;
+    }
+
+    .footer_new .footer_content .follow_us .us_box {
+        margin-top: 0.1rem;
+        padding: 0;
+    }
+
+    .footer_new .footer_content .follow_us .us_box>a {
+        width: 0.42rem;
+        height: 0.42rem;
+        border: 0.02rem solid rgba(255, 255, 255, 0.5);
+        border-radius: 50%;
+        margin-right: 0.2rem;
+    }
+
+    .footer_new .footer_content .follow_us .us_box>a>i {
+        font-size: 0.16rem;
+        line-height: 0.38rem;
+    }
+
+    .footer_new .footer_content .follow_us .us_box>a:hover {
+        border: 0.02rem solid #fff;
+    }
+
+    .footer_new .footer_content .follow_us .us_ipt {
+        width: 2.3rem;
+        height: 0.6rem;
+        border: 0.02rem solid rgba(255, 255, 255, 0.5);
+        border-radius: 0.04rem;
+        padding: 0.13rem 0.12rem;
+        margin-top: 0.5rem;
+    }
+
+    .footer_new .footer_content .follow_us .us_ipt>span {
+        font-size: 0.25rem;
+        line-height: 0.36rem;
+        margin-left: 0.1rem;
+    }
+
+    .footer_new .footer_content .follow_us .us_ipt .icon-languagetubiao,
+    .footer_new .footer_content .follow_us .us_ipt .icon-xiajiantou {
+        line-height: 0.36rem;
+        font-size: 0.16rem;
+    }
+
+    .footer_new .footer_content .follow_us .us_ipt .us_ipt_pop {
+        width: 2.3rem;
+        box-shadow: 0 0 0.06rem 0 rgba(0, 0, 0, 0.1);
+        border-radius: 0.04rem;
+        height: 2rem;
+        top: initial;
+        bottom: 0.45rem;
+        left: -0.02rem;
+    }
+
+    .footer_new .footer_content .follow_us .us_ipt .us_ipt_pop>p {
+        padding-left: 0.2rem;
+        padding-right: 0.08rem;
+    }
+
+    .footer_new .footer_content .follow_us .us_ipt .us_ipt_pop>p>i,
+    .footer_new .footer_content .follow_us .us_ipt .us_ipt_pop>p>span {
+        font-size: 0.18rem;
+        line-height: 0.32rem;
+    }
+
+    .footer_new .footer_infor {
+        height: auto;
+        overflow: hidden;
+        padding-top: 0.15rem;
+        width: 100%;
+    }
+
+    .footer_new .footer_infor .infor_left>span {
+        font-size: 0.18rem;
+        line-height: 0.3rem;
+        float: none;
+    }
+
+    .footer_new .footer_infor .infor_left>img {
+        width: 0.31rem;
+        height: 0.37rem;
+        float: none;
+        margin: 0;
+        vertical-align: -0.1rem;
+        margin-left: 0.1rem;
+    }
+
+    .footer_new .footer_infor .infor_left {
+        width: 100%;
+        padding-right: 0.7rem;
+    }
+
+    .footer_new .footer_content {
+        justify-content: start;
+    }
+}
